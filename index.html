@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Tracker</title>
+    <link rel="stylesheet" href="Dev.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Crypto Market</h1>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search by name or symbol">
+            <button id="searchBtn">Search</button>
+            
+            <button id="sortMarketCap">Sort by Market Cap</button>
+            <button id="sortChange">Sort by % Change</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Coin</th>
+                    <th>Symbol</th>
+                    <th>Price</th>
+                    <th>Volume</th>
+                    <th>Market Cap</th>
+                    <th>% Change</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+    <script src="Ansh.js"></script>
+</body>
+</html>

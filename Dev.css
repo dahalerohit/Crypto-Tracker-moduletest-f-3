@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111927;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #888;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    background: #00a6ff;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #0077c7;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table thead {
+    background: #1e2a38;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+}
+
+table tr {
+    border-bottom: 1px solid #222;
+}
+
+table tr:hover {
+    background: #1c2733;
+}
+
+img {
+    width: 30px;
+}
